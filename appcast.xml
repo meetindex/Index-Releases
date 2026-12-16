@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- Newest version first. Make Release.command adds each new one here. -->
     <item>
+      <title>INDEX 3.52</title>
+      <pubDate>Wed, 16 Dec 2026 17:27:57 GMT</pubDate>
+      <sparkle:version>0.3.52</sparkle:version>
+      <sparkle:shortVersionString>3.52</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<h2>What’s new in INDEX 3.52</h2><ul><li>Send to a friend: Share… now sends a project, a playlist or songs straight to a friend’s INDEX. AirDrop is still there, just below</li><li>Shared, on your account page, holds what friends send you for 12 hours, with Accept and Decline. Files are deleted from INDEX’s server once they’re added or declined</li><li>A bell on your Friends card shows new friend requests, with a red dot while one is waiting</li><li>Profile pictures: your friends now see the picture you choose, and you see theirs. You can also block someone, or report a picture</li><li>The privacy policy is updated for sending music and profile pictures (Settings, Help and about)</li><li>Move up and Move down have their arrows again</li></ul>]]></description>
+      <enclosure url="https://github.com/meetindex/Index-Releases/releases/download/v3.52/INDEX-3.52.zip" length="2335897" type="application/octet-stream" sparkle:edSignature="tPop1fAlEwmkW1QPjnn7jmX4uAcB6+cfEZVOztCuHh8cObHE6vx7Y0f1/fXwcMMJQGbaFOBjUhMVrloWgRJABQ=="/>
+    </item>
+    <item>
       <title>INDEX 3.51</title>
       <pubDate>Tue, 15 Dec 2026 17:25:29 GMT</pubDate>
       <sparkle:version>0.3.51</sparkle:version>
