@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- Newest version first. Make Release.command adds each new one here. -->
     <item>
+      <title>INDEX 3.53</title>
+      <pubDate>Sat, 19 Dec 2026 21:23:12 GMT</pubDate>
+      <sparkle:version>0.3.53</sparkle:version>
+      <sparkle:shortVersionString>3.53</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<h2>What’s new in INDEX 3.53</h2><ul><li>Sync: your devices signed into the same account bring their libraries together over the same Wi-Fi. Open Sync in your account and click Sync now</li><li>Your music goes straight from one device to the other, encrypted. INDEX’s server only keeps the list of your devices</li><li>It only runs when you click Sync now. If it stops (you left Wi-Fi, say), click Sync now again and it picks up where it left off</li><li>If the same thing changed on both devices, the newest change wins; edits made on both are both kept. Something deleted waits in Recently Deleted on the other device too</li><li>The privacy policy is updated for sync (Settings, Help and about)</li></ul>]]></description>
+      <enclosure url="https://github.com/meetindex/Index-Releases/releases/download/v3.53/INDEX-3.53.zip" length="2359635" type="application/octet-stream" sparkle:edSignature="0bHjjIsy9BRYGAuGO7uiIDz1nrFZYpf+VGEhwcuqPG2228/rS6SxbEyLXoQ+fp7C0zn/n+yE5iZmWpxfYHh4Cg=="/>
+    </item>
+    <item>
       <title>INDEX 3.52</title>
       <pubDate>Wed, 16 Dec 2026 17:27:57 GMT</pubDate>
       <sparkle:version>0.3.52</sparkle:version>
